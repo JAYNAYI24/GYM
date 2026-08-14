@@ -1,0 +1,141 @@
+﻿<%@ Master Language="VB" AutoEventWireup="false" CodeBehind="main.master.vb" Inherits="COLLEGE_PROJECT.main" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <title></title>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+
+    </asp:ContentPlaceHolder>
+    <style type="text/css">
+        .style1
+        {
+            width: 100%;
+            height: 98px;
+        }
+        .style2
+        {
+            width: 285px;
+            height: 101px;
+        }
+        .style3
+        {
+            height: 101px;
+        }
+        .style4
+        {
+            height: 88px;
+        }
+        .style5
+        {
+            width: 100%;
+        }
+        .style6
+        {
+            width: 441px;
+        }
+        .style7
+        {
+            width: 548px;
+        }
+    </style>
+</head>
+<body>
+    <form id="form1" runat="server">
+    <table class="style1">
+        <tr>
+            <td class="style4">
+                <table class="style1">
+                    <tr>
+                        <td class="style2">
+                            <asp:Image ID="Image1" runat="server" Height="110px" 
+                                ImageUrl="~/image/Untitled design (1).png" Width="286px" />
+                        </td>
+                        <td class="style3" 
+                            style="background-color: #008000; text-align: center; color: #FFFFFF; font-weight: normal; text-transform: capitalize; font-size: x-large; font-family: 'Bahnschrift Light'">
+                            GYM MANAGEMENT SYSTEM</td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+        <tr>
+            <td style="background-color: #008000">
+                <asp:Menu ID="Menu1" runat="server" Orientation="Horizontal">
+                    <Items>
+                        <asp:MenuItem NavigateUrl="~/HOME.aspx" Text="HOME" Value="HOME"></asp:MenuItem>
+                        <asp:MenuItem NavigateUrl="~/ABOUT_US.aspx" Text="ABOUT US" Value="ABOUT US">
+                        </asp:MenuItem>
+                        <asp:MenuItem NavigateUrl="~/CONTACT_US.aspx" Text="CONTACT US" 
+                            Value="CONTACT US"></asp:MenuItem>
+                        <asp:MenuItem NavigateUrl="~/GALLERY.aspx" Text="GALLERY" Value="GALLERY">
+                        </asp:MenuItem>
+                        <asp:MenuItem NavigateUrl="~/REGISTRATION.aspx" Text="REGISTRATION" 
+                            Value="REGISTRATION"></asp:MenuItem>
+                        <asp:MenuItem NavigateUrl="~/LOGIN.aspx" Text="LOGIN" Value="LOGIN">
+                        </asp:MenuItem>
+                        <asp:MenuItem NavigateUrl="~/MEMBER.aspx" Text="ADD MEMBER" Value="ADD USER">
+                        </asp:MenuItem>
+                    </Items>
+                    <StaticMenuItemStyle ForeColor="White" HorizontalPadding="45px" />
+                </asp:Menu>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+                </asp:ContentPlaceHolder>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <table class="style5">
+                    <tr>
+                        <td>
+                            <table class="style5">
+                                <tr>
+                                    <td bgcolor="#009900" class="style6" 
+                                        style="text-align: center; color: #000000;">
+                                        <asp:Label ID="Label1" runat="server" Font-Size="Large" ForeColor="White" 
+                                            Text="MAIN BRANCH :"></asp:Label>
+                                        <br />
+                                        <br />
+                                        406,AVATH MALL,JAKATNAKA,<br />
+                                        SURAT-395010<br />
+                                        <br />
+                                    </td>
+                                    <td bgcolor="#009900" class="style7" 
+                                        style="text-align: center; color: #000000;">
+                                        COPYRIGHTS TAKEN BY
+                                        <asp:Label ID="Label2" runat="server" ForeColor="White" Text="GORDON"></asp:Label>
+&nbsp;GYMS 2021</td>
+                                    <td bgcolor="#009900" style="text-align: center; color: #000000;">
+                                        <asp:Label ID="Label3" runat="server" Font-Size="Large" ForeColor="White" 
+                                            Text="FOLLOW US ON :"></asp:Label>
+                                        <br />
+                                        <br />
+                                        ||_GORDON_FITNESS_||<br />
+                                        <br />
+                                        @_GORDON_GYM<br />
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            &nbsp;</td>
+                    </tr>
+                    <tr>
+                        <td>
+                            &nbsp;</td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+    </form>
+</body>
+</html>
+
+    
